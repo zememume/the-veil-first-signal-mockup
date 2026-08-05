@@ -1,0 +1,24 @@
+:root {
+  color-scheme: dark;
+  --color-canvas: #171b1c;
+  --color-canvas-soft: #1c2122;
+  --color-surface: #222829;
+  --color-surface-raised: #293031;
+  --color-stone: #323737;
+  --color-text: #eee8da;
+  --color-text-soft: #c7c2b7;
+  --color-muted: #949c98;
+  --color-gold: #c7a96c;
+  --color-gold-bright: #e0c788;
+  --color-bronze: #806a4d;
+  --color-oxidized: #5f7a70;
+  --color-error: #d7a797;
+  --color-line: rgba(199, 169, 108, 0.28);
+  --color-line-soft: rgba(238, 232, 218, 0.12);
+  --shadow-gold: 0 0 30px rgba(199, 169, 108, 0.12);
+  --shadow-deep: 0 22px 70px rgba(0, 0, 0, 0.26);
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --font-body: Aptos, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --content-max: 1240px;
+  --page-gutter: clamp(1.25rem, 4vw, 4.5rem);
+}

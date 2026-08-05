@@ -1,0 +1,167 @@
+// DRAFT VISUAL PLACEHOLDER — not approved Canon, Product copy, or final Web Quest content.
+
+export const mockupContent = {
+  ui: {
+    back: "BACK",
+    continue: "CONTINUE",
+    signalProgress: "SIGNAL PROGRESS",
+    draftMarker: "CLICKABLE MOCKUP // DRAFT CONTENT",
+    referenceNotice: "Prototype visual reference. Origin and provenance are not asserted.",
+  },
+  intro: {
+    sealed: ["This record will open only once."],
+    warnings: [
+      ["Once you move forward,", "you will not be able to return."],
+      ["Read carefully."],
+    ],
+    narrative: [
+      ["Some things do not disappear."],
+      ["Only the reason they exist is forgotten."],
+      ["A shape remains in stone."],
+      ["Centuries later,", "the same line appears in another hand."],
+      ["A ritual survives."],
+      ["Its purpose is lost."],
+      ["A story is repeated."],
+      ["Its beginning is forgotten."],
+      ["People see the fragments."],
+      ["Not the connection between them."],
+      ["I will not tell you", "what this means."],
+      ["Not yet."],
+      ["First, I only want you to look."],
+      ["Can the same trace", "survive in two ages", "that never knew each other?"],
+      ["This message did not reach you by accident."],
+      ["But that does not mean", "you were chosen."],
+      ["Perhaps you simply..."],
+      ["noticed."],
+      ["Now decide."],
+      ["Will you ignore the connection?"],
+      ["Or will you follow it?"],
+    ],
+    startAction: "RECEIVE THE RECORD",
+    finalAction: "FOLLOW THE CONNECTION",
+    mute: "MUTE",
+    sound: "SOUND",
+  },
+  wq01: {
+    identity: "THE FIRST SIGNAL",
+    source: "UNKNOWN SOURCE",
+    label: "SIGNAL 01",
+    title: "THE SHAPE THAT RETURNED",
+    instruction: "Two records. Choose the detail repeated in both.",
+    options: [
+      "A single-path labyrinth",
+      "A hand stencil",
+      "A sun disc",
+      "A broken border",
+    ],
+    correctAnswer: "A single-path labyrinth",
+    success: ["The material changed.", "The form did not."],
+    retry: "Look at the path, not the surface.",
+    primaryRecords: ["ROCK SURFACE", "WOVEN MATERIAL"],
+    alternativeRecords: ["CAVE-WALL REFERENCE A", "CAVE-WALL REFERENCE B"],
+  },
+  wq02: {
+    label: "SIGNAL 02",
+    title: "A SYMBOL WITHOUT A NAME",
+    setup: "A form can survive after its first meaning is gone.",
+    prompt: "What does this symbol make you notice first?",
+    options: ["The path", "The centre", "The boundary", "The return"],
+    success: ["Interpretation changes.", "The form continues."],
+    objectLabel: "PROTOTYPE OBJECT // ORIGIN UNVERIFIED",
+  },
+  wq03: {
+    label: "SIGNAL 03",
+    title: "THE SUPPORTED THREAD",
+    setup: [
+      "Two explanations were attached to the same pattern.",
+      "Only one is supported by the record.",
+    ],
+    exerciseNotice: "FICTIONAL ARCHIVE EXERCISE",
+    objective: "Choose the claim the available record can support.",
+    evidenceLabel: "AVAILABLE RECORD",
+    evidence: [
+      "The form appears in different materials.",
+      "No verified contact is recorded between the two sources.",
+      "Both designs solve the problem of guiding the eye through one continuous route.",
+    ],
+    claimA: "The pattern must have travelled from one source to the other.",
+    claimB:
+      "The pattern may have emerged independently from a similar visual problem.",
+    supportedAnswer: "claim-b",
+    unsupported:
+      "That route is possible, but the available record does not establish it.",
+    success: [
+      "A connection is not proof of a route.",
+      "Evidence decides how much the connection can carry.",
+    ],
+  },
+  wq04: {
+    label: "SIGNAL 04",
+    title: "THE MESSAGE UNDER THE NOISE",
+    brokenSignal:
+      "TH— F—RM R—M—INED / M—ANING D—IFTED / S—ME—NE K—PT C—PYING / THE L—NK BEC—ME A ST—RY",
+    instruction:
+      "Restore the four fragments in the order that makes the signal coherent.",
+    operationHint:
+      "Drag the fragments, or use Move Up and Move Down on touch and keyboard.",
+    fragments: [
+      "The form remained.",
+      "Its first meaning drifted.",
+      "Someone kept copying the pattern.",
+      "The connection became a story.",
+    ],
+    restoreAction: "RESTORE SIGNAL",
+    unresolved:
+      "The sequence is still unstable. Continue arranging the fragments.",
+    success: ["Signal restored.", "Source still unknown."],
+    brokenKeeperLabel: "BROKEN KEEPER // INTERRUPTION",
+    interruption: [
+      "You put it in order.",
+      "That does not mean it happened in that order.",
+    ],
+    moveUp: "Move Up",
+    moveDown: "Move Down",
+  },
+  wq05: {
+    label: "SIGNAL 05",
+    title: "THE LINE IS STILL OPEN",
+    speaker: "LAST KEEPER",
+    setup: [
+      "You followed the signal far enough to see the pattern.",
+      "What happens next is your decision.",
+    ],
+    objective: "Choose how the signal should end.",
+    keepOpen: "KEEP THE CONNECTION OPEN",
+    close: "LET THE SIGNAL CLOSE",
+    closeResult: [
+      "The signal closes without penalty.",
+      "What you noticed remains yours.",
+    ],
+    keepOpenResult: "Leave an address the signal may return to.",
+  },
+  email: {
+    eyebrow: "OPTIONAL CONTINUATION",
+    title: "LEAVE A RETURN ADDRESS",
+    prompt: "Leave an address the signal may return to.",
+    emailLabel: "Email address",
+    consentLabel: "Send me occasional updates about The Veil.",
+    notice: "Mockup only. No address is transmitted or stored.",
+    submit: "SIMULATE CONNECTION",
+    skip: "SKIP FOR NOW",
+    invalid: "Enter a valid email address, or skip this step.",
+  },
+  completion: {
+    eyebrow: "WEB EXPERIENCE COMPLETE",
+    title: "THE SIGNAL HAS BEEN RECORDED",
+    body: "The connection may be recognised later.",
+    codeLabel: "PROTOTYPE-ONLY CODE",
+    code: "VEIL-DEMO",
+    codeNotice: "Not a production Signal Code. Not redeemable.",
+    continuityNotice:
+      "No badge, collectible, Archive item, alternate opening, or app continuity is promised by this mockup.",
+    reviewAction: "REVIEW THE SIGNAL",
+    resetAction: "RESET MOCKUP",
+  },
+} as const;
+
+export type MockupContent = typeof mockupContent;
