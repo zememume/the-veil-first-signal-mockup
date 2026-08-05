@@ -352,7 +352,7 @@ export function IntroScreen({
     const stageHeight = crawlMetrics.stageHeight || window.innerHeight;
     const trackHeight = crawlMetrics.trackHeight || stageHeight * 1.7;
     const startY = stageHeight * 0.76;
-    const endY = -trackHeight + stageHeight * 0.2;
+    const endY = -trackHeight - stageHeight * 0.12;
     return startY + (endY - startY) * crawlProgress;
   }, [crawlMetrics, crawlProgress]);
   const reducedChunkIndex = clamp(
@@ -426,6 +426,7 @@ export function IntroScreen({
         <div className="intro-world__fog intro-world__fog--near" />
         <div className="intro-world__golden-light" />
         <div className="intro-world__vignette" />
+        <div className="intro-world__sealed-treatment" />
       </div>
 
       <header className="intro-topbar">
